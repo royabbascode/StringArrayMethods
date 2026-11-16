@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\Code Academy\\StringArrayMethods\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92F26D87-0F64-4B6F-8433-922C4287A6B6}|StringArrayMethods\\StringArrayMethods.csproj|c:\\users\\lenovo\\desktop\\code academy\\stringarraymethods\\stringarraymethods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F26D87-0F64-4B6F-8433-922C4287A6B6}|StringArrayMethods\\StringArrayMethods.csproj|solutionrelative:stringarraymethods\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\Code Academy\\StringArrayMethods\\StringArrayMethods\\Program.cs",
+              "RelativeDocumentMoniker": "StringArrayMethods\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\Code Academy\\StringArrayMethods\\StringArrayMethods\\Program.cs",
+              "RelativeToolTip": "StringArrayMethods\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T13:23:27.605Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\bin\Debug\net10.0\StringArrayMethods.exe
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\bin\Debug\net10.0\StringArrayMethods.deps.json
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\bin\Debug\net10.0\StringArrayMethods.runtimeconfig.json
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\bin\Debug\net10.0\StringArrayMethods.dll
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\bin\Debug\net10.0\StringArrayMethods.pdb
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.AssemblyInfo.cs
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.dll
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\refint\StringArrayMethods.dll
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.pdb
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\StringArrayMethods.genruntimeconfig.cache
+C:\Users\LENOVO\Desktop\Code Academy\StringArrayMethods\StringArrayMethods\obj\Debug\net10.0\ref\StringArrayMethods.dll
